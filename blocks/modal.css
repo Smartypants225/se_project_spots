@@ -1,0 +1,73 @@
+.modal {
+  visibility: hidden;
+  background-color: rgba(0, 0, 0, 0.5);
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal_is-opened {
+  visibility: visible;
+}
+
+.modal__container {
+  background-color: #fff;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 730px;
+  padding: 32px 50px;
+  position: relative;
+}
+
+.modal__close-btn {
+  position: absolute;
+  top: 32px;
+  right: 50px;
+  width: 40px;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.modal__title {
+  margin: 0 0 32px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.modal__form {
+  display: flex;
+  flex-direction: column;
+}
+.modal__label {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 32px;
+
+}
+.modal__input {
+  display: block;
+  border: 1px solid #2121214d;
+  border-radius: 8px;
+  padding: 18px 16px;
+}
+.modal__input:placeholder {
+  color: #2121214d;
+}
+.modal__submit-btn {
+  max-width: 156px;
+  background-color: #212121;
+  color: #fcf5e5;
+  padding: 18px 32px;
+  text-align: center;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 16px;
+}
